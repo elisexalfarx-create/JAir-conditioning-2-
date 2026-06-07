@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>jAirconditioning - Instalación de Aires Acondicionados</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f7fa;
+}
+
+header{
+    background:#0077cc;
+    color:white;
+    padding:15px 30px;
+    position:sticky;
+    top:0;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    padding:8px 15px;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    background:white;
+    color:#0077cc;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background:linear-gradient(rgba(0,119,204,0.8), rgba(0,119,204,0.8)),
+    url('https://images.unsplash.com/photo-1581092919535-7146ff1a5901');
+    background-size:cover;
+    color:white;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:white;
+    color:#0077cc;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#0077cc;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    width:280px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card h3{
+    color:#0077cc;
+    margin-bottom:10px;
+}
+
+.contacto{
+    background:#0077cc;
+    color:white;
+    text-align:center;
+    border-radius:15px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#003b66;
+    color:white;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">ClimaCool</div>
+
+        <div class="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#acerca">Acerca de</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </nav>
+</header>
+
+<section id="inicio" class="hero">
+    <h1>Instalación de Aires Acondicionados</h1>
+    <p>Servicio profesional para hogares y empresas.</p>
+    <a href="#contacto" class="btn">Solicitar Cotización</a>
+</section>
+
+<section id="servicios">
+    <h2>Nuestros Servicios</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Instalación</h3>
+            <p>Instalamos equipos residenciales y comerciales.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mantenimiento</h3>
+            <p>Limpieza y revisión para un mejor rendimiento.</p>
+        </div>
+
+        <div class="card">
+            <h3>Reparación</h3>
+            <p>Diagnóstico y reparación de fallas técnicas.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="acerca">
+    <h2>Acerca de Nosotros</h2>
+    <p style="text-align:center;">
+        Somos una empresa especializada en instalación, mantenimiento
+        y reparación de aires acondicionados. Nuestro objetivo es
+        brindar comodidad y confianza a nuestros clientes.
+    </p>
+</section>
+
+<section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <p>📞 Teléfono: 7187-7545</p>
+    <p>📧 javi1987alfa@gmail.com</p>
+</section>
+
+<footer>
+    © 2026 jAirconditioning - Todos los derechos reservados.
+</footer>
+
+</body>
+</html>
